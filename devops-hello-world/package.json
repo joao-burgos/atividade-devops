@@ -1,0 +1,14 @@
+{
+  "name": "devops-hello-world",
+  "version": "1.0.0",
+  "description": "Aplicação Hello World em Node.js com Docker e GitHub Actions",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
